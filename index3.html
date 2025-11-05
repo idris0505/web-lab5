@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 3 – To-Do List with Local Storage</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    #taskInput { padding: 8px; font-size: 16px; width: 220px; }
+    button { padding: 8px 14px; font-size: 16px; margin-left: 6px; }
+    ul { margin-top: 20px; padding-left: 20px; }
+    li { margin: 6px 0; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <h2>My To-Do List</h2>
+  <input id="taskInput" type="text" placeholder="Enter task" />
+  <button onclick="addTask()">Add Task</button>
+
+  <ul id="taskList"></ul>
+
+  <script src="todo.js"></script>
+</body>
+</html>
